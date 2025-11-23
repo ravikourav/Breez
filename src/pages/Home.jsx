@@ -42,7 +42,7 @@ function Home() {
   };
 
   useEffect(() => {
-    handleSearch();
+    setInterval(() => handleSearch(), 10000);
   }, []);
 
   const weatherInfo = {
