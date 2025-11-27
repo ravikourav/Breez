@@ -1,6 +1,6 @@
-function DynamicScene({ weather }) {
+function DynamicScene({ weather, time }) {
   function getTimeOfDay() {
-    const hour = new Date().getHours(); // 0–23
+    const hour = new Date(time).getHours(); // 0–23
 
     if (hour >= 5 && hour < 12) return "morning";
     if (hour >= 12 && hour < 17) return "afternoon";
